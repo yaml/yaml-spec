@@ -1460,7 +1460,7 @@ the surrogate block[^surrogates] `xD800-xDFFF`, `xFFFE` and `xFFFF`.
 On input, a YAML [processor] must accept all characters in this printable
 subset.
 
-On output, a YAML [processor] must only produce only characters in this
+On output, a YAML [processor] must produce only characters in this
 printable subset.
 Characters outside this set must be [presented] using [escape] sequences.
 In addition, any allowed characters known to be non-printable should also be
@@ -2617,7 +2617,7 @@ block: |
 
 ## #. Empty Lines
 
-An _empty line_ line consists of the non-[content] [prefix] followed by a [line
+An _empty line_ consists of the non-[content] [prefix] followed by a [line
 break].
 
 ```
@@ -3974,7 +3974,7 @@ In addition, it is only possible to break a long single-quoted line where a
 * [c-quoted-quote] <!-- '' -->
 
 
-Single-quoted scalars are restricted to a single line when contained inside a
+Single-quoted scalars are restricted to a single line when contained inside an
 [implicit key].
 
 ```
